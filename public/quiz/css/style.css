@@ -1,0 +1,447 @@
+@import url("https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+:root,
+[data-bs-theme=light] {
+
+    /**
+@font family declaration
+*/
+    --tp-ff-body: 'Manrope', sans-serif;
+    --tp-ff-heading: 'Manrope', sans-serif;
+    --tp-ff-p: 'Manrope', sans-serif;
+    --tp-ff-fontawesome: "Font Awesome 6 Pro";
+
+    --bs-blue: #007bff;
+    --bs-indigo: #6610f2;
+    --bs-purple: #35639c;
+    --bs-pink: #e83e8c;
+    --bs-red: #ea5455;
+    --bs-orange: #fd7e14;
+    --bs-yellow: #ff9f43;
+    --bs-green: #28c76f;
+    --bs-teal: #20c997;
+    --bs-cyan: #00cfe8;
+    --bs-black: #4b465c;
+    --bs-white: #fff;
+    --bs-gray-dark: rgba(75, 70, 92, 0.8);
+    --bs-gray-25: rgba(75, 70, 92, 0.015);
+    --bs-gray-50: rgba(75, 70, 92, 0.03);
+    --bs-primary: #35639c;
+    --bs-secondary: #e23930;
+    --bs-success: #28c76f;
+    --bs-info: #00cfe8;
+    --bs-warning: #ff9f43;
+    --bs-danger: #ea5455;
+    --bs-light: #dfdfe3;
+    --bs-dark: #4b4b4b;
+    --bs-gray: rgba(75, 70, 92, 0.05);
+    --bs-primary-rgb: #35639c;
+    --bs-secondary-rgb: #e23930;
+    --bs-success-rgb: 40, 199, 111;
+    --bs-info-rgb: 0, 207, 232;
+    --bs-warning-rgb: 255, 159, 67;
+    --bs-danger-rgb: 234, 84, 85;
+    --bs-light-rgb: 223, 223, 227;
+    --bs-dark-rgb: 75, 75, 75;
+    --bs-gray-rgb: 75, 70, 92;
+    --bs-primary-text-emphasis: #2e2960;
+    --bs-secondary-text-emphasis: #434446;
+    --bs-success-text-emphasis: #10502c;
+    --bs-info-text-emphasis: #00535d;
+    --bs-warning-text-emphasis: #66401b;
+    --bs-danger-text-emphasis: #5e2222;
+    --bs-light-text-emphasis: rgba(75, 70, 92, 0.7);
+    --bs-dark-text-emphasis: rgba(75, 70, 92, 0.7);
+    --bs-primary-bg-subtle: #e3e1fc;
+    --bs-secondary-bg-subtle: #eeeeef;
+    --bs-success-bg-subtle: #d4f4e2;
+    --bs-info-bg-subtle: #ccf5fa;
+    --bs-warning-bg-subtle: #ffecd9;
+    --bs-danger-bg-subtle: #fbdddd;
+    --bs-light-bg-subtle: rgba(251, 250, 251, 0.525);
+    --bs-dark-bg-subtle: rgba(75, 70, 92, 0.4);
+    --bs-primary-border-subtle: #c7c2f9;
+    --bs-secondary-border-subtle: #dcdddf;
+    --bs-success-border-subtle: #a9e9c5;
+    --bs-info-border-subtle: #99ecf6;
+    --bs-warning-border-subtle: #ffd9b4;
+    --bs-danger-border-subtle: #f7bbbb;
+    --bs-light-border-subtle: rgba(75, 70, 92, 0.2);
+    --bs-dark-border-subtle: rgba(75, 70, 92, 0.5);
+    --bs-white-rgb: 255, 255, 255;
+    --bs-black-rgb: 75, 70, 92;
+    --bs-font-sans-serif: "Public Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+    --bs-font-monospace: "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    --bs-gradient: linear-gradient(180deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0));
+    --bs-root-font-size: 16px;
+    --bs-body-font-family: var(--bs-font-sans-serif);
+    --bs-body-font-size: 0.9375rem;
+    --bs-body-font-weight: 400;
+    --bs-body-line-height: 1.47;
+    --bs-body-color: #6f6b7d;
+    --bs-body-color-rgb: 111, 107, 125;
+    --bs-body-bg: #f8f7fa;
+    --bs-body-bg-rgb: 248, 247, 250;
+    --bs-emphasis-color: #4b465c;
+    --bs-emphasis-color-rgb: 75, 70, 92;
+    --bs-secondary-color: rgba(111, 107, 125, 0.75);
+    --bs-secondary-color-rgb: 111, 107, 125;
+    --bs-secondary-bg: rgba(75, 70, 92, 0.2);
+    --bs-secondary-bg-rgb: 75, 70, 92;
+    --bs-tertiary-color: rgba(111, 107, 125, 0.5);
+    --bs-tertiary-color-rgb: 111, 107, 125;
+    --bs-tertiary-bg: rgba(75, 70, 92, 0.05);
+    --bs-tertiary-bg-rgb: 75, 70, 92;
+    --bs-heading-color: #5d596c;
+    --bs-link-color: #35639c;
+    --bs-link-color-rgb: 115, 103, 240;
+    --bs-link-decoration: none;
+    --bs-link-hover-color: #e23930;
+    --bs-link-hover-color-rgb: 104, 93, 216;
+    --bs-code-color: #e83e8c;
+    --bs-highlight-color: #6f6b7d;
+    --bs-highlight-bg: #ffecd9;
+    --bs-border-width: 1px;
+    --bs-border-style: solid;
+    --bs-border-color: #dbdade;
+    --bs-border-color-translucent: rgba(75, 70, 92, 0.175);
+    --bs-border-radius: 0.375rem;
+    --bs-border-radius-sm: 0.25rem;
+    --bs-border-radius-lg: 0.5rem;
+    --bs-border-radius-xl: 0.625rem;
+    --bs-border-radius-xxl: 2rem;
+    --bs-border-radius-2xl: var(--bs-border-radius-xxl);
+    --bs-border-radius-pill: 50rem;
+    --bs-box-shadow: 0 0.25rem 1rem rgba(165, 163, 174, 0.45);
+    --bs-box-shadow-sm: 0 0.125rem 0.25rem rgba(165, 163, 174, 0.3);
+    --bs-box-shadow-lg: 0 0.625rem 1.25rem rgba(165, 163, 174, 0.4);
+    --bs-box-shadow-inset: inset 0 1px 2px rgba(75, 70, 92, 0.075);
+    --bs-focus-ring-width: 0.15rem;
+    --bs-focus-ring-opacity: 0.75;
+    --bs-focus-ring-color: rgba(75, 70, 92, 0.75);
+    --bs-form-valid-color: #28c76f;
+    --bs-form-valid-border-color: #28c76f;
+    --bs-form-invalid-color: #ea5455;
+    --bs-form-invalid-border-color: #ea5455;
+}
+p, span{
+    font-size: 16px;
+    margin: 0;
+}
+body {
+  width: 100%;
+    font-family: var(--tp-ff-body);
+  height: auto;
+}
+.HorizontalQuiz {
+  padding: 10px 75px;
+}
+header {
+  height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transform: translateY(-100%);
+  transition: 1.5s cubic-bezier(0.19, 1, 0.22, 1);
+}
+.logo {
+  display: flex;
+  align-items: center;
+}
+.logo {
+  font-size: 50px;
+  color: var(--text-color);
+  font-weight: 900;
+}
+.logo img {
+  margin-right: 5px;
+}
+.logo span {
+  background: var(--primary-color);
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+}
+.totalQuiz {
+    font-size: 18px;
+    font-weight: 800;
+    width: 180px;
+    height: auto;
+    text-align: left;
+}
+.totalQuiz span {
+  font-size: 18px;
+  font-weight: 400;
+}
+.bar {
+  background-color: rgb(227, 228, 230);
+  width: 100%;
+  height: 9px;
+  border-radius: 20px;
+  margin-top: 10px;
+}
+.bar .progress {
+  background-color: var(--primary-color);
+  height: 100%;
+  width: 0;
+  border-radius: inherit;
+  transition: 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+.quizDetail {
+  font-size: 25px;
+  font-weight: 400;
+}
+.quizDetail span {
+  color: var(--primary-color);
+  font-weight: 800;
+  text-transform: capitalize;
+  margin-right: 3px;
+}
+main {
+  --main-color: rgb(239, 244, 247);
+  background-color: var(--main-color);
+  padding: 50px 40px;
+  width: 100%;
+}
+.timer {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-color: rgb(255, 255, 255);
+  border: solid 10px rgb(26, 176, 204);
+  margin-left: auto;
+  display: grid;
+  place-content: center;
+  font-size: 50px;
+  font-weight: 900;
+  color: var(--text-color);
+}
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+.swiper-3d .swiper-slide-shadow {
+  background-color: rgba(0, 0, 0, 0);
+}
+fieldset {
+  /*background-color: var(--main-color);*/
+}
+.mainHeading p {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: auto;
+  margin-bottom: 20px;
+  gap: 22px;
+  font-size: 18px;
+  color: var(--text-color);
+  font-weight: 600;
+  line-height: 1.4;
+}
+.mainHeading span {
+  border-radius: 50%;
+  background-color: rgb(255, 255, 255);
+  min-width: 44px;
+  height: 44px;
+  font-size: 20px;
+  color: var(--text-color);
+  display: grid;
+  place-content: center;
+}
+
+.radioField {
+  height: 60px;
+  width: 100%;
+  position: relative;
+  margin-bottom: 8px;
+  padding-left: 40px;
+
+  display: grid;
+  align-content: center;
+}
+.radioField input {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  background-color: var(--main-color);
+  cursor: pointer;
+  overflow: hidden;
+
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.radioField label {
+  font-size: 16px;
+  color: var(--text-color);
+  font-weight: 500;
+  position: relative;
+  pointer-events: none;
+  transition: 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+.radioField input:before {
+  content: "";
+  width: 100%;
+  height: 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: var(--primary-color);
+  transition: 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+.radioField input:checked:before {
+  height: 100%;
+}
+.radioField input:checked ~ label {
+  color: rgb(255, 255, 255);
+}
+footer {
+  height: 70px;
+  /*width: 90%;*/
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+  /*font-size: 20px;*/
+  font-weight: 400;
+  color: var(--text-color);
+}
+
+.container,
+.container-fluid,
+.container-xxl,
+.container-xl,
+.container-lg,
+.container-md,
+.container-sm {
+    --bs-gutter-x: 1.5rem;
+    --bs-gutter-y: 0;
+    width: 100%;
+    padding-right: calc(var(--bs-gutter-x) * 0.5);
+    padding-left: calc(var(--bs-gutter-x) * 0.5);
+    margin-right: auto;
+    margin-left: auto;
+}
+
+/*.btn-primary {
+    color: #34639a;
+    background-color: transparent;
+    border-color: #34639a;
+}
+
+.btn-primary:hover {
+    color: #fff;
+    background-color: #34639a;
+    border-color: #34639a;
+}
+
+.btn-primary.disabled, .btn-primary:disabled {
+    color: #a8aaae !important;
+    border-color: transparent !important;
+    background: #f2f2f3 !important;
+    box-shadow: none;
+}*/
+
+.radioField label p {
+    margin-bottom: 0 !important;
+}
+
+ .quizResults .card{
+     background-clip: padding-box;box-shadow: 0 0.25rem 1.125rem rgba(75, 70, 92, 0.1);
+ }
+
+.showResults .form-check{
+    position: relative;
+    margin-bottom: 5px;
+    border-radius: 4px;
+    padding: .4em;
+}
+
+.showResults .question {
+    background: white;
+    font-size: 18px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin: 10px 5px;
+    background-clip: padding-box;box-shadow: 0 0.25rem 1.125rem rgba(75, 70, 92, 0.1);
+}
+
+.showResults .question .question_text{
+    font-weight: 600;
+    font-size: 14pt;
+    line-height: 1.5;
+    letter-spacing: 0;
+    margin-bottom: 10px;
+}
+.showResults .question .validation{
+    margin-right: 5px;
+}
+.showResults .question .number{
+    margin-right: 5px;
+    width: 35px;
+}
+.showResults .question .question_text p{
+    margin-bottom: 0 !important;
+}
+.showResults .question .question_text.incorrect{
+    color: red;
+}
+.showResults .question .question_text.correct{
+    color: green;
+}
+
+.showResults .form-check-input:disabled~.form-check-label, .showResults .form-check-input[disabled]~.form-check-label
+{
+    opacity: inherit !important;
+}
+
+.showResults label p{
+    margin: 0;
+    opacity: initial;
+    font-weight: 400;
+}
+
+.showResults .question .answers .incorrect{
+    color: red;
+    background-color: rgb(252,232,230);
+}
+
+.showResults .question .answers .correct{
+    color: green;
+    background-color: rgb(230, 244, 234);
+}
+
+
+@media (min-width: 1400px) {
+    .container-xxl, .container-xl, .container-lg, .container-md, .container-sm, .container {
+        max-width: 1440px;
+    }
+}
+@media (min-width: 1200px) {
+    .container-xl, .container-lg, .container-md, .container-sm, .container {
+        max-width: 1140px;
+    }
+}
+@media (min-width: 992px) {
+    .container-lg, .container-md, .container-sm, .container {
+        max-width: 960px;
+    }
+}
+@media (min-width: 768px) {
+    .container-md, .container-sm, .container {
+        max-width: 1280px;
+    }
+    .showResults .question {
+        margin: 20px;
+    }
+}
+@media (min-width: 576px) {
+    .container-sm, .container {
+        max-width: 540px;
+    }
+    .showResults .question {
+        /*margin: 10px 10px;*/
+    }
+
+}
